@@ -1,0 +1,19 @@
+Superuser:
+Username: admin
+Password: admin123
+
+Manager User:
+Username: manager1
+Password: manager123
+
+Delivery Crew:
+Username: delivery1
+Password: delivery123
+
+Customer Users:
+Username: customer1
+Password: customer123
+Username: customer2
+Password: customer123
+
+All passwords follow the pattern: username + "123"

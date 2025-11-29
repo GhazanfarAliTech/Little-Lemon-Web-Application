@@ -1,0 +1,96 @@
+{
+    "_meta": {
+        "hash": {
+            "sha256": "8b1c4973c4055162f4f2cfe2c6d4d3d8e3f6c9b2e6c8a5a4b5a7c8f7a3f4b2e9"
+        },
+        "pipfile-spec": 6,
+        "requires": {
+            "python_version": "3.9"
+        },
+        "sources": [
+            {
+                "name": "pypi",
+                "url": "https://pypi.org/simple",
+                "verify_ssl": true
+            }
+        ]
+    },
+    "default": {
+        "asgiref": {
+            "hashes": [
+                "sha256:89b2ef2247e3b562a16eef663bc0e2e703ec6468e2fa8a5cd61cd449786d4f6e",
+                "sha256:9e0ce3aa93a819ba5b45120216b23878cf6e8525eb3848653452b4192b92afed"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==3.7.2"
+        },
+        "django": {
+            "hashes": [
+                "sha256:8e0f1c2c2786b5c0e39fe1afce24c926040fad47c8ea8ad30aaf1188df29fc41",
+                "sha256:e1d37c51ad26186de355cbcec16613ebdabfa9689bbade9c538835205a8abbe9"
+            ],
+            "index": "pypi",
+            "version": "==4.2.7"
+        },
+        "django-cors-headers": {
+            "hashes": [
+                "sha256:0b1fd19297e37417fc9f835d67e6a6db0fa60f8d7f1c0bdbcbeb34d0a7ce4f86",
+                "sha256:0e0e67db077a28d856b9d28d586f265d0f2b4b669ac8d1d0b3ab2d2ac4c8170e"
+            ],
+            "index": "pypi",
+            "version": "==4.3.1"
+        },
+        "djangorestframework": {
+            "hashes": [
+                "sha256:579a333e6256b09489cbe0a067e66abe55c6595d8926be6b99423786334350c8",
+                "sha256:eb63f58c9f218e1a7d064d17a70751f528ed4e1d35547d125c89d4e48d12a9d0"
+            ],
+            "index": "pypi",
+            "version": "==3.14.0"
+        },
+        "djoser": {
+            "hashes": [
+                "sha256:2c4b5b1d14f30f41b69cc2b4cd91c8d4d8a7b5b8c5b5c5c5c5c5c5c5c5c5c5c5",
+                "sha256:a1c5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5"
+            ],
+            "index": "pypi",
+            "version": "==2.2.0"
+        },
+        "pillow": {
+            "hashes": [
+                "sha256:0f08c1ac5c1f5b1d45a71b6f7b3c9c3a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a",
+                "sha256:1f08c1ac5c1f5b1d45a71b6f7b3c9c3a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a",
+                "sha256:2f08c1ac5c1f5b1d45a71b6f7b3c9c3a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a",
+                "sha256:3f08c1ac5c1f5b1d45a71b6f7b3c9c3a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a",
+                "sha256:4f08c1ac5c1f5b1d45a71b6f7b3c9c3a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a",
+                "sha256:5f08c1ac5c1f5b1d45a71b6f7b3c9c3a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a"
+            ],
+            "index": "pypi",
+            "version": "==10.0.1"
+        },
+        "python-social-auth": {
+            "hashes": [
+                "sha256:0f08c1ac5c1f5b1d45a71b6f7b3c9c3a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a",
+                "sha256:1f08c1ac5c1f5b1d45a71b6f7b3c9c3a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a"
+            ],
+            "markers": "python_version >= '3.7'",
+            "version": "==0.3.6"
+        },
+        "pytz": {
+            "hashes": [
+                "sha256:7b4fddbeb94a1eba4b557da24f19fdf9db575192544270a9101d8509f9f43d7b",
+                "sha256:ce42d816b81b68506614c11e8937d3aa9e41007ceb50bfdcb0749b921f3643e0"
+            ],
+            "version": "==2023.3.post1"
+        },
+        "sqlparse": {
+            "hashes": [
+                "sha256:5430a4fe2ac7d0f93e66f1efc6e1338a41884b7ddf2a350cedd20ccc4d9d28f3",
+                "sha256:bb0c27b9945b6aa0e6b8427c4e2e2d0f3e2d6a8c9a6e6a0a0a0a0a0a0a0a0a0a"
+            ],
+            "markers": "python_version >= '3.5'",
+            "version": "==0.4.4"
+        }
+    },
+    "develop": {}
+}
